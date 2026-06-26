@@ -1,0 +1,21 @@
+student_id,name,class,math,english,science,computer,further_math
+S001,Adewale Bakare,JSS3,78,65,82,90,70
+S002,Chioma Okafor,JSS3,55,72,60,88,45
+S003,Emeka Nwosu,JSS3,90,80,95,92,88
+S004,Fatima Abdullahi,JSS3,40,55,48,60,35
+S005,Grace Okonkwo,JSS3,67,90,74,78,62
+S006,Hassan Musa,JSS3,82,60,79,85,80
+S007,Ifeoma Eze,JSS3,95,88,91,94,93
+S008,James Adeyemi,JSS3,30,45,38,52,28
+S009,Kemi Lawal,JSS3,72,68,70,75,65
+S010,Lanre Balogun,JSS3,58,62,55,70,50
+S011,Musa Garba,SSS1,85,70,88,91,82
+S012,Ngozi Chukwu,SSS1,60,75,65,80,55
+S013,Olumide Adebayo,SSS1,45,50,42,58,40
+S014,Precious Otieno,SSS1,92,85,90,95,89
+S015,Quadri Salami,SSS1,70,65,72,76,68
+S016,Rukayat Ibrahim,SSS1,38,48,40,55,32
+S017,Seun Afolabi,SSS1,80,78,83,87,77
+S018,Tunde Oladele,SSS1,65,70,68,72,60
+S019,Uche Nnamdi,SSS1,88,82,86,90,85
+S020,Victoria Eze,SSS1,52,58,50,65,48
